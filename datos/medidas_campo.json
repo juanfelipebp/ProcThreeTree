@@ -1,0 +1,122 @@
+{
+ "ceiba_bonga": {
+  "n_parcelas_restauracion": 1,
+  "n_bosque_vecino": 16,
+  "h_med": 8.0,
+  "h_p90": 17.0,
+  "h_max": 17.0,
+  "dap_med": 21.8,
+  "dap_p90": 28.2,
+  "copa_diam_med": 2.4,
+  "copa_sobre_altura": 0.61,
+  "n_todos": 1
+ },
+ "ceiba_de_leche": {
+  "n_parcelas_restauracion": 4,
+  "n_bosque_vecino": 25,
+  "h_med": 9.0,
+  "h_p90": 16.0,
+  "h_max": 19.0,
+  "dap_med": 17.0,
+  "dap_p90": 38.5,
+  "copa_diam_med": 4.7,
+  "copa_sobre_altura": 0.57,
+  "n_todos": 7
+ },
+ "guacimo": {
+  "n_parcelas_restauracion": 30,
+  "n_bosque_vecino": 216,
+  "h_med": 9.0,
+  "h_p90": 12.0,
+  "h_max": 17.0,
+  "dap_med": 13.0,
+  "dap_p90": 19.1,
+  "copa_diam_med": 4.5,
+  "copa_sobre_altura": 0.79,
+  "n_todos": 61
+ },
+ "guarumo": {
+  "n_parcelas_restauracion": 8,
+  "n_bosque_vecino": 173,
+  "h_med": 12.0,
+  "h_p90": 17.0,
+  "h_max": 23.0,
+  "dap_med": 16.2,
+  "dap_p90": 24.6,
+  "copa_diam_med": 5.5,
+  "copa_sobre_altura": 0.52,
+  "n_todos": 9
+ },
+ "hobo": {
+  "n_parcelas_restauracion": 11,
+  "n_bosque_vecino": 73,
+  "h_med": 9.0,
+  "h_p90": 16.0,
+  "h_max": 30.0,
+  "dap_med": 16.0,
+  "dap_p90": 40.2,
+  "copa_diam_med": 4.5,
+  "copa_sobre_altura": 0.5,
+  "n_todos": 12
+ },
+ "majagua_colora": {
+  "n_parcelas_restauracion": 7,
+  "n_bosque_vecino": 25,
+  "h_med": 7.5,
+  "h_p90": 15.0,
+  "h_max": 19.0,
+  "dap_med": 19.6,
+  "dap_p90": 45.7,
+  "copa_diam_med": 4.5,
+  "copa_sobre_altura": 0.56,
+  "n_todos": 7
+ },
+ "polvillo": {
+  "n_parcelas_restauracion": 2,
+  "n_bosque_vecino": 0,
+  "h_med": 5.5,
+  "h_p90": 5.9,
+  "h_max": 6.0,
+  "dap_med": 11.2,
+  "dap_p90": 11.5,
+  "copa_diam_med": 4.0,
+  "copa_sobre_altura": 0.74,
+  "n_todos": 3
+ },
+ "roble_rosado": {
+  "n_parcelas_restauracion": 3,
+  "n_bosque_vecino": 0,
+  "h_med": 10.0,
+  "h_p90": 13.2,
+  "h_max": 14.0,
+  "dap_med": 30.1,
+  "dap_p90": 34.1,
+  "copa_diam_med": 6.5,
+  "copa_sobre_altura": 0.7,
+  "n_todos": 7
+ },
+ "santacruz": {
+  "n_parcelas_restauracion": 25,
+  "n_bosque_vecino": 56,
+  "h_med": 10.0,
+  "h_p90": 16.0,
+  "h_max": 17.0,
+  "dap_med": 13.4,
+  "dap_p90": 20.3,
+  "copa_diam_med": 4.5,
+  "copa_sobre_altura": 0.69,
+  "n_todos": 52
+ },
+ "vara_de_humo": {
+  "n_parcelas_restauracion": 48,
+  "n_bosque_vecino": 359,
+  "h_med": 12.0,
+  "h_p90": 17.4,
+  "h_max": 25.0,
+  "dap_med": 15.0,
+  "dap_p90": 23.2,
+  "copa_diam_med": 4.7,
+  "copa_sobre_altura": 0.57,
+  "n_todos": 100
+ }
+}
