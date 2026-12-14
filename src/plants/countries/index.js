@@ -6,6 +6,7 @@ import { australia } from './australia.js'
 import { japan } from './japan.js'
 import { china } from './china.js'
 import { colombia } from './colombia.js'
+import { bosqueSecoCaribe } from './colombia-bosque-seco.js'
 import { india } from './india.js'
 import { southafrica } from './south-africa.js'
 import { uk } from './uk.js'
@@ -20,7 +21,7 @@ const groups = {
   australia,
   japan,
   china,
-  colombia,
+  colombia: [...colombia, ...bosqueSecoCaribe],
   india,
   'south-africa': southafrica,
   uk,
